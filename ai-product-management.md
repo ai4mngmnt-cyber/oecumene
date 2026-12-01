@@ -225,7 +225,7 @@ AI Product Management показывает, как эти условия про�
 
 # AI Product Management и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Product Management может включать множество конкретных AI Use Cases:
 
@@ -328,5 +328,5 @@ AI Product Management связан с:
 - [AI Operating Model](https://oecumene.space/ai-operating-model.html)
 - [AI Capability](https://oecumene.space/ai-capability.html)
 - [AI Leadership](https://oecumene.space/ai-leadership.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Project Management](https://oecumene.space/ai-project-management.html)

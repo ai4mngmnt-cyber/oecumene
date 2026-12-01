@@ -316,7 +316,7 @@ AI Maturity может оценивать степень развития это
 
 # AI Maturity и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Use Cases могут отражать переход:
 
@@ -473,7 +473,7 @@ AI Maturity связана с:
 - [AI Operating Model](https://oecumene.space/ai-operating-model.html)
 - [AI Roles & Responsibilities](https://oecumene.space/ai-roles-responsibilities.html)
 - [AI Risk Management](https://oecumene.space/ai-risk-management.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Tool Selection](https://oecumene.space/ai-tool-selection.html)
 - [AI Strategy](https://oecumene.space/ai-strategy.html)
 - [AI Leadership](https://oecumene.space/ai-leadership.html)

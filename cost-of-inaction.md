@@ -286,12 +286,17 @@ AI Fluency (свободное владение AI) тоже не покупае
 ## Связанные материалы
 
 * **[AI Navigation](ai-navigation.md)** — навигационный подход к AI для собственников бизнеса
-* **[AI Owner Capability Profile](ai-owner-capability-profile.md)** — профиль AI-возможностей собственника
+* **AI Owner Capability Profile** — профиль AI-возможностей собственника
 
 ### Навигация
 
-**[← AI Navigation](ai-navigation.md)** · **[Главная](README.md)**
+**[← AI Navigation](ai-navigation.md)** · **[Главная](/)**
 
 ---
 
 *Рабочая позиция и исследовательская гипотеза · версия 0.1 · сентябрь 2026*
+
+
+## Связанные материалы
+
+- [Самое дорогое решение — ничего не делать](/cost-of-inaction-post.html)

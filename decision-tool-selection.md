@@ -282,7 +282,7 @@ Decision & Tool Selection помогает отделить:
 
 # Decision & Tool Selection и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Use Case может быть результатом анализа потенциального способа применения AI.
 
@@ -429,7 +429,7 @@ Decision & Tool Selection связан с:
 - [AI Management](https://oecumene.space/ai-management.html)
 - [AI Governance](https://oecumene.space/ai-governance.html)
 - [AI Literacy](https://oecumene.space/ai-literacy.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Tool Selection](https://oecumene.space/ai-tool-selection.html)
 - [AI Capability](https://oecumene.space/ai-capability.html)
 - [AI Maturity](https://oecumene.space/ai-maturity.html)

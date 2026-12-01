@@ -227,7 +227,7 @@ AI Project Management поддерживает управление отдель
 
 # AI Transformation и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Use Cases могут быть отправной точкой трансформации.
 
@@ -324,4 +324,4 @@ AI Transformation связана с:
 - [AI Business Process Management](https://oecumene.space/ai-business-process-management.html)
 - [AI Product Management](https://oecumene.space/ai-product-management.html)
 - [AI Project Management](https://oecumene.space/ai-project-management.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases

@@ -187,7 +187,7 @@ AI Operating Model определяет организационные усло�
 
 # AI Decision Making и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Decision Making может выступать как отдельный класс AI Use Cases.
 
@@ -337,6 +337,6 @@ AI Decision Making связан с:
 - [AI Capability](https://oecumene.space/ai-capability.html)
 - [AI Operating Model](https://oecumene.space/ai-operating-model.html)
 - [Hybrid Thinking](https://oecumene.space/hybrid-thinking.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Project Management](https://oecumene.space/ai-project-management.html)
 - [AI Product Management](https://oecumene.space/ai-product-management.html)

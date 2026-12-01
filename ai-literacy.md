@@ -291,3 +291,8 @@ AI Literacy связана с другими направлениями OECUMENE
 - [AI Leadership](https://oecumene.space/ai-leadership.html)
 - [Management](https://oecumene.space/management.html)
 
+
+
+## Связанные материалы
+
+- [AI Literacy by Role](/ai-literacy-by-role.html)

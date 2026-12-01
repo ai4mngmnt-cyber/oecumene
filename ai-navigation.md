@@ -413,7 +413,7 @@ Navigation может предшествовать формированию ст
 
 # AI Navigation и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Use Case может появиться как результат Navigation.
 
@@ -686,7 +686,7 @@ AI Navigation связана с:
 - [AI Capability](https://oecumene.space/ai-capability.html)
 - [AI Maturity](https://oecumene.space/ai-maturity.html)
 - [Hybrid Thinking](https://oecumene.space/hybrid-thinking.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [Decision & Tool Selection](https://oecumene.space/decision-tool-selection.html)
 - [AI Tool Selection](https://oecumene.space/ai-tool-selection.html)
 - [AI Change Management](https://oecumene.space/ai-change-management.html)

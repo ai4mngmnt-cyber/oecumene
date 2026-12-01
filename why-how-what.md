@@ -241,7 +241,7 @@ WHY / HOW / WHAT может помогать формировать вопрос
 
 # WHY / HOW / WHAT и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 Use Case можно рассматривать через:
 
@@ -347,5 +347,5 @@ WHY / HOW / WHAT связан с:
 - [Universal Thinking Lens](https://oecumene.space/universal-thinking-lens.html)
 - [AI Management](https://oecumene.space/ai-management.html)
 - [AI Governance](https://oecumene.space/ai-governance.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [i3 Framework](https://oecumene.space/i3-framework.html)

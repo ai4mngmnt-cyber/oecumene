@@ -286,11 +286,11 @@ And another:
 ## Related materials
 
 * **[AI Navigation](ai-navigation.md)** — a navigation-first approach to AI for business owners
-* **[AI Owner Capability Profile](ai-owner-capability-profile.md)** — an AI capability profile for business owners
+* **AI Owner Capability Profile** — an AI capability profile for business owners
 
 ### Navigation
 
-**[← AI Navigation](ai-navigation.md)** · **[Home](README.md)**
+**[← AI Navigation](ai-navigation.md)** · **[Home](/en/)**
 
 ---
 

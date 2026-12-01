@@ -45,6 +45,10 @@
       </div>
       {% endunless %}
 
+      {% if page.alternate_ru and page.alternate_en %}
+      <nav aria-label="Language"><a href="{{ page.alternate_ru | relative_url }}" lang="ru">Русский</a> · <a href="{{ page.alternate_en | relative_url }}" lang="en">English</a></nav>
+      {% endif %}
+
       {{ content }}
 
       {% if page.url == "/" or page.url == "/en/" %}

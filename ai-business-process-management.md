@@ -122,7 +122,7 @@ AI может обеспечивать:
 
 # AI Business Process Management и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Use Case может быть определён внутри существующего бизнес-процесса.
 
@@ -292,5 +292,5 @@ AI Business Process Management связан с:
 - [AI Capability](https://oecumene.space/ai-capability.html)
 - [AI Leadership](https://oecumene.space/ai-leadership.html)
 - [Hybrid Thinking](https://oecumene.space/hybrid-thinking.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Project Management](https://oecumene.space/ai-project-management.html)

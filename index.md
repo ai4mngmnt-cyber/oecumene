@@ -78,7 +78,7 @@ AI Management исследует, как организация развивае
 
 Подробнее:
 
-[AI Management (управление применением ИИ)](https://github.com/ai4mngmnt-cyber/oecumene/blob/main/ai-management.md)
+[AI Management (управление применением ИИ)](https://oecumene.space/ai-management.html)
 
 ---
 
@@ -90,7 +90,7 @@ AI Governance определяет основания, принципы и ог�
 
 Подробнее:
 
-[AI Governance (управление и регулирование применения ИИ)](https://github.com/ai4mngmnt-cyber/oecumene/blob/main/ai-governance.md)
+[AI Governance (управление и регулирование применения ИИ)](https://oecumene.space/ai-governance.html)
 
 ---
 
@@ -131,7 +131,7 @@ HOW — это уровень архитектуры и способов дей�
 
 Подробнее:
 
-[Architecture (архитектура)](https://github.com/ai4mngmnt-cyber/oecumene/blob/main/architecture.md)
+[Architecture (архитектура)](https://oecumene.space/architecture.html)
 
 ---
 
@@ -145,7 +145,7 @@ HOW — это уровень архитектуры и способов дей�
 
 Подробнее:
 
-[Architecture Map (карта архитектуры)](https://github.com/ai4mngmnt-cyber/oecumene/blob/main/architecture-map.md)
+[Architecture Map (карта архитектуры)](https://oecumene.space/architecture-map.html)
 
 ---
 
@@ -164,7 +164,7 @@ WHAT показывает:
 
 Подробнее:
 
-[WHAT — Results of System Realization (результаты реализации системы)](https://github.com/ai4mngmnt-cyber/oecumene/blob/main/what.md)
+[WHAT — Results of System Realization (результаты реализации системы)](https://oecumene.space/what.html)
 
 ---
 
@@ -176,7 +176,7 @@ WHAT показывает:
 
 Подробнее:
 
-[Disciplines (дисциплины)](https://github.com/ai4mngmnt-cyber/oecumene/blob/main/disciplines.md)
+[Disciplines (дисциплины)](https://oecumene.space/disciplines.html)
 
 ---
 
@@ -220,7 +220,7 @@ OECUMENE использует линзы как инструменты пони�
 
 Подробнее:
 
-[Lenses (линзы)](https://github.com/ai4mngmnt-cyber/oecumene/blob/main/lenses.md)
+[Lenses (линзы)](https://oecumene.space/lenses.html)
 
 ---
 
@@ -230,7 +230,7 @@ OECUMENE использует линзы как инструменты пони�
 
 Подробнее:
 
-[Gharajedaghi Lens (линза Гараджедаги)](https://github.com/ai4mngmnt-cyber/oecumene/blob/main/gharajedaghi-lens.md)
+[Gharajedaghi Lens (линза Гараджедаги)](https://oecumene.space/gharajedaghi-lens.html)
 
 ---
 
@@ -238,7 +238,7 @@ OECUMENE использует линзы как инструменты пони�
 
 Одним из примеров применения архитектурного подхода является:
 
-[Governance Architect (архитектор управления)](https://github.com/ai4mngmnt-cyber/oecumene/blob/main/governance-architect.md)
+[Governance Architect (архитектор управления)](https://oecumene.space/governance-architect.html)
 
 ---
 

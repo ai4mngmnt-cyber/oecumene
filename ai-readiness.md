@@ -347,7 +347,7 @@ AI Leadership влияет на готовность организации че
 
 # AI Readiness и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 Use Cases могут использоваться для проверки готовности организации к конкретным сценариям применения AI.
 
@@ -499,7 +499,7 @@ AI Readiness связана с:
 - [AI Strategy](https://oecumene.space/ai-strategy.html)
 - [AI Change Management](https://oecumene.space/ai-change-management.html)
 - [AI Risk Management](https://oecumene.space/ai-risk-management.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Tool Selection](https://oecumene.space/ai-tool-selection.html)
 - [Decision & Tool Selection](https://oecumene.space/decision-tool-selection.html)
 - [AI Roles & Responsibilities](https://oecumene.space/ai-roles-responsibilities.html)

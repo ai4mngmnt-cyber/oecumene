@@ -276,7 +276,7 @@ Risk Management является одним из элементов такой �
 
 # AI Risk Management и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 Каждый AI Use Case может иметь собственный профиль рисков.
 
@@ -486,7 +486,7 @@ AI Risk Management связан с:
 - [AI Governance](https://oecumene.space/ai-governance.html)
 - [AI Capability](https://oecumene.space/ai-capability.html)
 - [AI Operating Model](https://oecumene.space/ai-operating-model.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Tool Selection](https://oecumene.space/ai-tool-selection.html)
 - [Decision & Tool Selection](https://oecumene.space/decision-tool-selection.html)
 - [AI Change Management](https://oecumene.space/ai-change-management.html)

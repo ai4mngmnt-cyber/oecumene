@@ -173,7 +173,7 @@ Process Owner отвечает за определённый процесс.
 
 # Data Owner и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Use Case может требовать определения:
 
@@ -255,6 +255,6 @@ Data Owner связан с:
 - [AI Governance](https://oecumene.space/ai-governance.html)
 - [AI Risk Management](https://oecumene.space/ai-risk-management.html)
 - [AI Roles & Responsibilities](https://oecumene.space/ai-roles-responsibilities.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Tool Selection](https://oecumene.space/ai-tool-selection.html)
 - [Process Owner](https://oecumene.space/process-owner.html)

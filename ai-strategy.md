@@ -185,7 +185,7 @@ AI Governance обеспечивает условия ответственнос
 
 # AI Strategy и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Use Cases могут служить материалом для стратегического выбора.
 
@@ -319,8 +319,13 @@ AI Strategy связана с:
 - [AI Capability](https://oecumene.space/ai-capability.html)
 - [AI Operating Model](https://oecumene.space/ai-operating-model.html)
 - [Hybrid Thinking](https://oecumene.space/hybrid-thinking.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Business Process Management](https://oecumene.space/ai-business-process-management.html)
 - [AI Product Management](https://oecumene.space/ai-product-management.html)
 - [AI Change Management](https://oecumene.space/ai-change-management.html)
 - [AI Project Management](https://oecumene.space/ai-project-management.html)
+
+
+## Связанные материалы
+
+- [AI Transformation](/ai-transformation.html)

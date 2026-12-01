@@ -284,7 +284,7 @@ AI Risk Management должен учитывать риски не только 
 
 # AI Tool Selection и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Use Case описывает конкретный сценарий применения AI.
 
@@ -434,8 +434,8 @@ AI Tool Selection связан с:
 - [AI Governance](https://oecumene.space/ai-governance.html)
 - [AI Capability](https://oecumene.space/ai-capability.html)
 - [AI Maturity](https://oecumene.space/ai-maturity.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [Decision & Tool Selection](https://oecumene.space/decision-tool-selection.html)
 - [AI Risk Management](https://oecumene.space/ai-risk-management.html)
 - [AI Roles & Responsibilities](https://oecumene.space/ai-roles-responsibilities.html)
-- [AI Implementation](https://oecumene.space/ai-implementation.html)
+- AI Implementation

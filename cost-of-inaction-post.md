@@ -104,7 +104,7 @@ https://ai4mngmnt-cyber.github.io/oecumene/en/cost-of-inaction.en.html
 
 ### Навигация
 
-**[← Cost of Inaction](cost-of-inaction.html)** · **[Главная](README.md)**
+**[← Cost of Inaction](cost-of-inaction.html)** · **[Главная](/)**
 
 ---
 

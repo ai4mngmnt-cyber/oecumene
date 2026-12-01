@@ -218,7 +218,7 @@ Knowledge Management позволяет сохранять, распростра
 
 # AI Knowledge Management и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 AI Knowledge Management может включать множество AI Use Cases:
 
@@ -322,5 +322,5 @@ AI Knowledge Management связан с:
 - [AI Operating Model](https://oecumene.space/ai-operating-model.html)
 - [AI Capability](https://oecumene.space/ai-capability.html)
 - [AI Leadership](https://oecumene.space/ai-leadership.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Business Process Management](https://oecumene.space/ai-business-process-management.html)

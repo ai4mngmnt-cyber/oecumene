@@ -202,3 +202,10 @@ OECUMENE is an evolving authorial model.
 It is not a finished doctrine.
 
 It is an ongoing inquiry in which ideas are tested through practice, observation, and the development of intellectual assets.
+
+
+## Related reading
+
+- [AI Literacy](/en/ai-literacy.html)
+- [AI Project Management](/en/ai-project-management.html)
+- [The Cost of Inaction](/en/cost-of-inaction.en.html)

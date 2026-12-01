@@ -352,3 +352,9 @@ AI Management связан с:
 - [AI Product Management](https://oecumene.space/ai-product-management.html)
 - [Governance Architect](https://oecumene.space/governance-architect.html)
 - [AI-enabled Architecture](https://oecumene.space/ai-enabled-architecture.html)
+
+
+## Связанные материалы
+
+- [AI Knowledge Management](/ai-knowledge-management.html)
+- [AI Decision Making](/ai-decision-making.html)

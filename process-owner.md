@@ -171,7 +171,7 @@ Process Owner является специализированной ролью �
 
 # Process Owner и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 При поиске AI Use Cases процесс является естественной единицей анализа.
 
@@ -272,6 +272,6 @@ Process Owner связан с:
 - [AI Governance](https://oecumene.space/ai-governance.html)
 - [AI Risk Management](https://oecumene.space/ai-risk-management.html)
 - [AI Roles & Responsibilities](https://oecumene.space/ai-roles-responsibilities.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [AI Tool Selection](https://oecumene.space/ai-tool-selection.html)
 - [AI Change Management](https://oecumene.space/ai-change-management.html)

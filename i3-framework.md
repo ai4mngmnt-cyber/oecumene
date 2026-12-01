@@ -259,7 +259,7 @@ AI Management может использовать i3 для перехода:
 
 # i3 и AI Use Cases
 
-[AI Use Cases](https://oecumene.space/ai-use-cases.html)
+AI Use Cases
 
 Use Case может возникать как результат перехода:
 
@@ -395,6 +395,6 @@ i3 Framework связан с:
 - [Universal Thinking Lens](https://oecumene.space/universal-thinking-lens.html)
 - [AI Management](https://oecumene.space/ai-management.html)
 - [AI Governance](https://oecumene.space/ai-governance.html)
-- [AI Use Cases](https://oecumene.space/ai-use-cases.html)
+- AI Use Cases
 - [Decision & Tool Selection](https://oecumene.space/decision-tool-selection.html)
 - [AI Navigation](https://oecumene.space/ai-navigation.html)
