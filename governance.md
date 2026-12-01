@@ -286,3 +286,8 @@ Governance связан с другими направлениями OECUMENE:
 - [Governance Architect](https://oecumene.space/governance-architect.html)
 - [AI Governance](https://oecumene.space/ai-governance.html)
 - [AI-enabled Architecture](https://oecumene.space/ai-enabled-architecture.html)
+
+## Роли и ответственность
+
+- [Data Owner — Владелец данных](/data-owner.html)
+- [Process Owner — Владелец процесса](/process-owner.html)
