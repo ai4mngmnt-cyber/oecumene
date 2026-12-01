@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Governance — Управление системами искусственного интеллекта"
+description: "Управление системами искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-governance.html"
+alternate_ru: "/ai-governance.html"
+alternate_en: "/en/ai-governance.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Governance

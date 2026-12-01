@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "WHAT — Что является результатом реализации системы"
+description: "Что является результатом реализации системы"
+lang: "ru"
+permalink: "/what.html"
+alternate_ru: "/what.html"
+alternate_en: "/en/what.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # WHAT

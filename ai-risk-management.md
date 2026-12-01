@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Risk Management — Управление рисками применения искусственного интеллекта"
+description: "Управление рисками применения искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-risk-management.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Risk Management

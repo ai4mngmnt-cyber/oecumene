@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Disciplines — Дисциплины как результат реализации системы"
+description: "Дисциплины как результат реализации системы"
+lang: "ru"
+permalink: "/disciplines.html"
+alternate_ru: "/disciplines.html"
+alternate_en: "/en/disciplines.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Disciplines

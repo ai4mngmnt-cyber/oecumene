@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Архитектура управления сложными бизнес-системами"
+description: "OECUMENE — интеллектуальная экосистема для создания ценности в сложных гибридных системах: человеческий интеллект, AI и организационное управление."
+lang: "ru"
+permalink: "/"
+alternate_ru: "/"
+alternate_en: "/en/"
+---
 ![OECUMENE](assets/images/oecumene-banner.png)
 
 # [OECUMENE](https://oecumene.space/)

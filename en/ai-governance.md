@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Governance"
+description: "Governing Artificial Intelligence Systems"
+lang: "en"
+permalink: "/en/ai-governance.html"
+alternate_ru: "/ai-governance.html"
+alternate_en: "/en/ai-governance.html"
+---
 # AI Governance
 
 ## Governing Artificial Intelligence Systems

@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Literacy — ИИ-грамотность"
+description: "ИИ-грамотность"
+lang: "ru"
+permalink: "/ai-literacy.html"
+alternate_ru: "/ai-literacy.html"
+alternate_en: "/en/ai-literacy.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Literacy

@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Business Process Management — Управление бизнес-процессами с применением искусственного интеллекта"
+description: "Управление бизнес-процессами с применением искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-business-process-management.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Business Process Management

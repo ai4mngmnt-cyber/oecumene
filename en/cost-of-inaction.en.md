@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "The Cost of Inaction"
+description: "Why doing nothing may become more dangerous for a business than using AI incorrectly"
+lang: "en"
+permalink: "/en/cost-of-inaction.en.html"
+alternate_ru: "/cost-of-inaction.html"
+alternate_en: "/en/cost-of-inaction.en.html"
+---
 # The Cost of Inaction
 
 ## Why doing nothing may become more dangerous for a business than using AI incorrectly

@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "WHY"
+description: "Values, Principles, and the Purpose of the System"
+lang: "en"
+permalink: "/en/why.html"
+alternate_ru: "/why.html"
+alternate_en: "/en/why.html"
+---
 # WHY
 
 ## Values, Principles, and the Purpose of the System

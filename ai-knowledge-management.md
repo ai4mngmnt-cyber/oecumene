@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Knowledge Management — Управление знаниями с применением искусственного интеллекта"
+description: "Управление знаниями с применением искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-knowledge-management.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Knowledge Management

@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI-enabled Architecture — Архитектура системы с искусственным интеллектом как организационной способностью"
+description: "Архитектура системы с искусственным интеллектом как организационной способностью"
+lang: "ru"
+permalink: "/ai-enabled-architecture.html"
+alternate_ru: "/ai-enabled-architecture.html"
+alternate_en: "/en/ai-enabled-architecture.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI-enabled Architecture

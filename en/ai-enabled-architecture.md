@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI-enabled Architecture"
+description: "AI-enabled Architecture as an Organizational Capability"
+lang: "en"
+permalink: "/en/ai-enabled-architecture.html"
+alternate_ru: "/ai-enabled-architecture.html"
+alternate_en: "/en/ai-enabled-architecture.html"
+---
 # AI-enabled Architecture
 
 ## AI-enabled Architecture as an Organizational Capability

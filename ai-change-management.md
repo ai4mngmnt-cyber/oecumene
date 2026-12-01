@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Change Management — Управление организационными изменениями с применением искусственного интеллекта"
+description: "Управление организационными изменениями с применением искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-change-management.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Change Management

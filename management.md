@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Management — Управление как дисциплина создания и реализации ценности"
+description: "Управление как дисциплина создания и реализации ценности"
+lang: "ru"
+permalink: "/management.html"
+alternate_ru: "/management.html"
+alternate_en: "/en/management.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Management

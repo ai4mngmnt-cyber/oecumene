@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Literacy by Role — ИИ-грамотность по ролям"
+description: "ИИ-грамотность по ролям"
+lang: "ru"
+permalink: "/ai-literacy-by-role.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Literacy by Role

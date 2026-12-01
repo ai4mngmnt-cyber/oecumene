@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "Universal Thinking Lens — Универсальная линза мышления"
+description: "Универсальная линза мышления"
+lang: "ru"
+permalink: "/universal-thinking-lens.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Universal Thinking Lens

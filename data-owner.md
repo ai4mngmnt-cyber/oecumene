@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "Data Owner — Владелец данных"
+description: "Владелец данных"
+lang: "ru"
+permalink: "/data-owner.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Data Owner

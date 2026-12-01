@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Tool Selection — Выбор инструментов искусственного интеллекта"
+description: "Выбор инструментов искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-tool-selection.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Tool Selection

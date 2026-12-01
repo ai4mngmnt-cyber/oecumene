@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "WHY — Почему система существует"
+description: "Почему система существует"
+lang: "ru"
+permalink: "/why.html"
+alternate_ru: "/why.html"
+alternate_en: "/en/why.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # WHY

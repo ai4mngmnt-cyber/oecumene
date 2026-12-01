@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Transformation — Организационная трансформация с применением искусственного интеллекта"
+description: "Организационная трансформация с применением искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-transformation.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Transformation

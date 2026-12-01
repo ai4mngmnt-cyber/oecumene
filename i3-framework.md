@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "i3 Framework — Insight → Idea → Initiative"
+description: "Фреймворк OECUMENE для перехода от понимания к действию: инсайт, идея, инициатива."
+lang: "ru"
+permalink: "/i3-framework.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # i3 Framework

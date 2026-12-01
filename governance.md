@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Governance — Управление как способность системы сохранять направление и согласованность"
+description: "Управление как способность системы сохранять направление и согласованность"
+lang: "ru"
+permalink: "/governance.html"
+alternate_ru: "/governance.html"
+alternate_en: "/en/governance.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Governance

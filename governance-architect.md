@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Governance Architect — Архитектор управления сложными системами"
+description: "Архитектор управления сложными системами"
+lang: "ru"
+permalink: "/governance-architect.html"
+alternate_ru: "/governance-architect.html"
+alternate_en: "/en/governance-architect.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Governance Architect

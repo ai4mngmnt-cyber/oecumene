@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "WHAT"
+description: "Results of System Realization"
+lang: "en"
+permalink: "/en/what.html"
+alternate_ru: "/what.html"
+alternate_en: "/en/what.html"
+---
 # WHAT
 
 ## Results of System Realization

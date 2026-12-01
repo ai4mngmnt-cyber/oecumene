@@ -1,6 +1,11 @@
 ---
-layout: default
-title: OECUMENE
+layout: "default"
+title: "Governance Architecture for Complex Business Systems"
+description: "OECUMENE explores value creation in complex hybrid systems through human intelligence, artificial intelligence and organizational management."
+lang: "en"
+permalink: "/en/"
+alternate_ru: "/"
+alternate_en: "/en/"
 ---
 
 <div class="oecumene-hero">

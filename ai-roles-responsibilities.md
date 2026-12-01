@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Roles & Responsibilities — Роли и ответственность в системах с искусственным интеллектом"
+description: "Роли и ответственность в системах с искусственным интеллектом"
+lang: "ru"
+permalink: "/ai-roles-responsibilities.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Roles & Responsibilities

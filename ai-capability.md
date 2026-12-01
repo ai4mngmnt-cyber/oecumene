@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Capability — Организационная способность в области ИИ"
+description: "Организационная способность в области ИИ"
+lang: "ru"
+permalink: "/ai-capability.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Capability

@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Navigation — Навигация в условиях неопределённости"
+description: "Навигация в условиях неопределённости"
+lang: "ru"
+permalink: "/ai-navigation.html"
+alternate_ru: "/ai-navigation.html"
+alternate_en: "/en/ai-navigation.html"
+---
 # AI Navigation
 
 ## Навигация в условиях неопределённости

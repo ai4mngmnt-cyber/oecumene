@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Project Management"
+description: "Managing Projects in an AI-Enabled Environment"
+lang: "en"
+permalink: "/en/ai-project-management.html"
+alternate_ru: "/ai-project-management.html"
+alternate_en: "/en/ai-project-management.html"
+---
 # AI Project Management
 
 ## Managing Projects in an AI-Enabled Environment

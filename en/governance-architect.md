@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Governance Architect"
+description: "Governance Architecture for Complex Systems"
+lang: "en"
+permalink: "/en/governance-architect.html"
+alternate_ru: "/governance-architect.html"
+alternate_en: "/en/governance-architect.html"
+---
 # Governance Architect
 
 ## Governance Architecture for Complex Systems

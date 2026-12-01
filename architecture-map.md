@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Architecture Map — Карта архитектуры OECUMENE"
+description: "Карта архитектуры OECUMENE"
+lang: "ru"
+permalink: "/architecture-map.html"
+alternate_ru: "/architecture-map.html"
+alternate_en: "/en/architecture-map.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Architecture Map

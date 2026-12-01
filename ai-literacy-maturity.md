@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Literacy Maturity — Зрелость ИИ-грамотности"
+description: "Зрелость ИИ-грамотности"
+lang: "ru"
+permalink: "/ai-literacy-maturity.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Literacy Maturity

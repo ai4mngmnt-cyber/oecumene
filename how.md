@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "HOW — Как система реализует своё предназначение"
+description: "Как система реализует своё предназначение"
+lang: "ru"
+permalink: "/how.html"
+alternate_ru: "/how.html"
+alternate_en: "/en/how.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # HOW

@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Product Management — Управление продуктами с применением искусственного интеллекта"
+description: "Управление продуктами с применением искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-product-management.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Product Management

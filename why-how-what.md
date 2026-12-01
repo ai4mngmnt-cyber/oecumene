@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "WHY / HOW / WHAT — Причинно-следственная архитектура понимания системы"
+description: "Причинно-следственная архитектура понимания системы"
+lang: "ru"
+permalink: "/why-how-what.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # WHY / HOW / WHAT

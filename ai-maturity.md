@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Maturity — Зрелость организации в применении искусственного интеллекта"
+description: "Зрелость организации в применении искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-maturity.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Maturity

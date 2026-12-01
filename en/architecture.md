@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Architecture"
+description: "Architecture as a Mechanism for Realizing System Intent"
+lang: "en"
+permalink: "/en/architecture.html"
+alternate_ru: "/architecture.html"
+alternate_en: "/en/architecture.html"
+---
 # Architecture
 
 ## Architecture as a Mechanism for Realizing System Intent

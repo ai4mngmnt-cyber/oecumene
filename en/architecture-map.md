@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Architecture Map"
+description: "The OECUMENE Architecture Map"
+lang: "en"
+permalink: "/en/architecture-map.html"
+alternate_ru: "/architecture-map.html"
+alternate_en: "/en/architecture-map.html"
+---
 # Architecture Map
 
 ## The OECUMENE Architecture Map

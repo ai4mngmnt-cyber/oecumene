@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Archipelago Lens — Линза архипелага для понимания сложных систем"
+description: "Линза архипелага для понимания сложных систем"
+lang: "ru"
+permalink: "/archipelago-lens.html"
+alternate_ru: "/archipelago-lens.html"
+alternate_en: "/en/archipelago-lens.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Archipelago Lens

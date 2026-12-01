@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "HOW"
+description: "Architecture and Implementation"
+lang: "en"
+permalink: "/en/how.html"
+alternate_ru: "/how.html"
+alternate_en: "/en/how.html"
+---
 # HOW
 
 ## Architecture and Implementation

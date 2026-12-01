@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Archipelago Lens"
+description: "A Lens for Understanding Interconnected Intellectual Assets"
+lang: "en"
+permalink: "/en/archipelago-lens.html"
+alternate_ru: "/archipelago-lens.html"
+alternate_en: "/en/archipelago-lens.html"
+---
 # Archipelago Lens
 
 ## A Lens for Understanding Interconnected Intellectual Assets

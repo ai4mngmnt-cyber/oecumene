@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "Decision & Tool Selection — Принятие решений и выбор инструментов"
+description: "Принятие решений и выбор инструментов"
+lang: "ru"
+permalink: "/decision-tool-selection.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Decision & Tool Selection

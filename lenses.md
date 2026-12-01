@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Lenses — Линзы как инструменты понимания сложных систем"
+description: "Линзы как инструменты понимания сложных систем"
+lang: "ru"
+permalink: "/lenses.html"
+alternate_ru: "/lenses.html"
+alternate_en: "/en/lenses.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Lenses

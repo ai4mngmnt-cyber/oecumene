@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Leadership — Лидерство в области ИИ"
+description: "Лидерство в области ИИ"
+lang: "ru"
+permalink: "/ai-leadership.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Leadership

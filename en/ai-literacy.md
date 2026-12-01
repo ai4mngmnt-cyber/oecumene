@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Literacy"
+description: "Developing the Ability to Understand and Work with Artificial Intelligence"
+lang: "en"
+permalink: "/en/ai-literacy.html"
+alternate_ru: "/ai-literacy.html"
+alternate_en: "/en/ai-literacy.html"
+---
 # AI Literacy
 
 ## Developing the Ability to Understand and Work with Artificial Intelligence

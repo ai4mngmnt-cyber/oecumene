@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Management"
+description: "Managing Artificial Intelligence as Part of the Management System"
+lang: "en"
+permalink: "/en/ai-management.html"
+alternate_ru: "/ai-management.html"
+alternate_en: "/en/ai-management.html"
+---
 # AI Management
 
 ## Managing Artificial Intelligence as Part of the Management System

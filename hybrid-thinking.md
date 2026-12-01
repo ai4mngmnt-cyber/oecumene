@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "Hybrid Thinking — Гибридное мышление"
+description: "Гибридное мышление"
+lang: "ru"
+permalink: "/hybrid-thinking.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Hybrid Thinking

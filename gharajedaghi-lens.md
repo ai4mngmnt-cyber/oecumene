@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Gharajedaghi Lens — Линза системного мышления для понимания сложных систем"
+description: "Линза системного мышления для понимания сложных систем"
+lang: "ru"
+permalink: "/gharajedaghi-lens.html"
+alternate_ru: "/gharajedaghi-lens.html"
+alternate_en: "/en/gharajedaghi-lens.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Gharajedaghi Lens

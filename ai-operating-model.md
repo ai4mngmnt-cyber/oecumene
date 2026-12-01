@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Operating Model — Операционная модель применения ИИ"
+description: "Операционная модель применения ИИ"
+lang: "ru"
+permalink: "/ai-operating-model.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Operating Model

@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Readiness — Готовность организации к применению искусственного интеллекта"
+description: "Готовность организации к применению искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-readiness.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Readiness

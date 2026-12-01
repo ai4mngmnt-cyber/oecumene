@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Architecture — Архитектура как механизм реализации намерения системы"
+description: "Архитектура как механизм реализации намерения системы"
+lang: "ru"
+permalink: "/architecture.html"
+alternate_ru: "/architecture.html"
+alternate_en: "/en/architecture.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Architecture

@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Navigation"
+description: "A Navigation Approach to AI for Business Owners"
+lang: "en"
+permalink: "/en/ai-navigation.html"
+alternate_ru: "/ai-navigation.html"
+alternate_en: "/en/ai-navigation.html"
+---
 # AI Navigation
 
 ## A Navigation Approach to AI for Business Owners

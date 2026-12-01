@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Последствия бездействия"
+description: "Почему для бизнеса становится опасным не только неправильное использование AI, но и отсутствие действий"
+lang: "ru"
+permalink: "/cost-of-inaction.html"
+alternate_ru: "/cost-of-inaction.html"
+alternate_en: "/en/cost-of-inaction.en.html"
+---
 # Последствия бездействия
 
 ## Почему для бизнеса становится опасным не только неправильное использование AI, но и отсутствие действий

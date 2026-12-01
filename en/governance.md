@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Governance"
+description: "Governance as a Discipline for Maintaining Direction and Alignment"
+lang: "en"
+permalink: "/en/governance.html"
+alternate_ru: "/governance.html"
+alternate_en: "/en/governance.html"
+---
 # Governance
 
 ## Governance as a Discipline for Maintaining Direction and Alignment

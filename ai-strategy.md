@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Strategy — Стратегия применения искусственного интеллекта"
+description: "Стратегия применения искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-strategy.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Strategy

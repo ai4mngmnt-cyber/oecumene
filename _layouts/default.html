@@ -1,10 +1,15 @@
 <!doctype html>
-<html lang="{{ site.lang | default: 'en-US' }}">
+<html lang="{{ page.lang | default: site.lang | default: 'ru' }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   {% seo %}
+
+  {% if page.alternate_ru and page.alternate_en %}
+  <link rel="alternate" hreflang="ru" href="{{ page.alternate_ru | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ page.alternate_en | absolute_url }}">
+  {% endif %}
 
   <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 </head>

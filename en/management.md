@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Management"
+description: "Management as a Discipline of Creating and Realizing Value"
+lang: "en"
+permalink: "/en/management.html"
+alternate_ru: "/management.html"
+alternate_en: "/en/management.html"
+---
 # Management
 
 ## Management as a Discipline of Creating and Realizing Value

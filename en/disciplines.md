@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Disciplines"
+description: "Disciplines as a Result of System Realization"
+lang: "en"
+permalink: "/en/disciplines.html"
+alternate_ru: "/disciplines.html"
+alternate_en: "/en/disciplines.html"
+---
 # Disciplines
 
 ## Disciplines as a Result of System Realization

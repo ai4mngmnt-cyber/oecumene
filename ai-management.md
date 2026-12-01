@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Management — Управление искусственным интеллектом как организационной способностью"
+description: "Управление искусственным интеллектом как организационной способностью"
+lang: "ru"
+permalink: "/ai-management.html"
+alternate_ru: "/ai-management.html"
+alternate_en: "/en/ai-management.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Management

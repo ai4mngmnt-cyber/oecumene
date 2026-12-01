@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Lenses"
+description: "Lenses as Tools for Understanding Complex Systems"
+lang: "en"
+permalink: "/en/lenses.html"
+alternate_ru: "/lenses.html"
+alternate_en: "/en/lenses.html"
+---
 # Lenses
 
 ## Lenses as Tools for Understanding Complex Systems

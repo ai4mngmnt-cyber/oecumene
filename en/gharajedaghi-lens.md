@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "Gharajedaghi Lens"
+description: "A Systems Thinking Lens for Understanding Complex Systems"
+lang: "en"
+permalink: "/en/gharajedaghi-lens.html"
+alternate_ru: "/gharajedaghi-lens.html"
+alternate_en: "/en/gharajedaghi-lens.html"
+---
 # Gharajedaghi Lens
 
 ## A Systems Thinking Lens for Understanding Complex Systems

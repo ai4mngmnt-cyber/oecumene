@@ -1,3 +1,12 @@
+---
+layout: "default"
+title: "AI Project Management — Управление проектами с применением искусственного интеллекта"
+description: "Управление проектами с применением искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-project-management.html"
+alternate_ru: "/ai-project-management.html"
+alternate_en: "/en/ai-project-management.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Project Management

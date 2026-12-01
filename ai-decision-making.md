@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "AI Decision Making — Принятие решений с применением искусственного интеллекта"
+description: "Принятие решений с применением искусственного интеллекта"
+lang: "ru"
+permalink: "/ai-decision-making.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # AI Decision Making

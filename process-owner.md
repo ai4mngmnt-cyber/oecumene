@@ -1,3 +1,10 @@
+---
+layout: "default"
+title: "Process Owner — Владелец процесса"
+description: "Владелец процесса"
+lang: "ru"
+permalink: "/process-owner.html"
+---
 # [OECUMENE](https://oecumene.space/)
 
 # Process Owner
