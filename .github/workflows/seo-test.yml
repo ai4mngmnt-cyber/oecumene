@@ -1,0 +1,21 @@
+name: SEO Patch Test v1.1
+on:
+  push:
+    branches: ['seo/patch-v1.1']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build GitHub Pages
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Validate generated SEO
+        run: python3 .github/seo-check.py
+      - name: Validate internal links
+        run: python3 .github/seo-links.py
