@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>OSMI SDI-F3-001 Control Feed</title>
+    <link>https://oecumene.space/osmi/tests/sdi-f3-001-slot.html</link>
+    <description>Controlled live source for F3 WebSpider change detection</description>
+    <language>en</language>
+    <item>
+      <title>OSMI SDI-F3-001 Slot State</title>
+      <link>https://oecumene.space/osmi/tests/sdi-f3-001-slot.html</link>
+      <guid isPermaLink="true">https://oecumene.space/osmi/tests/sdi-f3-001-slot.html</guid>
+      <description>Controlled slot-state page</description>
+    </item>
+  </channel>
+</rss>
